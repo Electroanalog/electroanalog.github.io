@@ -32,6 +32,14 @@ title: Home
 		</div>
 		<div class="project-code">SAT-SRB</div>
 	  </div>
+	
+	  <div class="project">
+        <a href="/neptune-srb">Neptune Smart Reset Button</a>
+        <div class="description">
+          A Switchless mod firmware replacement for Cosam Neptune and compatible Sega Genesis / Mega Drive hardware, featuring region selection, VF switching, In-Game Reset and RGB LED feedback.
+        </div>
+        <div class="project-code">Neptune-SRB</div>
+      </div>
 
 	<div class="project project-with-image">
 	  <div class="project-title-text">
