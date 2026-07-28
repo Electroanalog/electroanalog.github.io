@@ -36,7 +36,7 @@ title: Home
 	  <div class="project">
         <a href="/neptune-srb">Neptune Smart Reset Button</a>
         <div class="description">
-          A Switchless mod firmware replacement for Cosam Neptune and compatible Sega Genesis / Mega Drive hardware, featuring region selection, VF switching, In-Game Reset and RGB LED feedback.
+          A PIC16F630 Switchless mod firmware replacement for Cosam Neptune board and compatible Sega Genesis / Mega Drive hardware, featuring region selection, VF switching, In-Game Reset (IGR) and RGB LED feedback.
         </div>
         <div class="project-code">Neptune-SRB</div>
       </div>
