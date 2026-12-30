@@ -34,20 +34,20 @@ title: Home
 	  </div>
 
 	  <div class="project">
-		<a href="/sat-srb">Saturn Smart Reset Button</a>
-		<div class="description">
-		  Switchless mod for Sega Saturn using PIC16F630/76 to control multi-BIOS, region, frequency and reset with RGB LED feedback.
-		</div>
-		<div class="project-code">SAT-SRB</div>
-	  </div>
-	
-	  <div class="project">
         <a href="/neptune-srb">Neptune Smart Reset Button</a>
         <div class="description">
           A PIC16F630 Switchless mod firmware replacement for Cosam Neptune board and compatible Sega Genesis / Mega Drive hardware, featuring region selection, VF switching, In-Game Reset (IGR) and RGB LED feedback.
         </div>
         <div class="project-code">Neptune-SRB</div>
       </div>
+
+	  <div class="project">
+		<a href="/sat-srb">Saturn Smart Reset Button</a>
+		<div class="description">
+		  Switchless mod for Sega Saturn using PIC16F630/76 to control multi-BIOS, region, frequency and reset with RGB LED feedback.
+		</div>
+		<div class="project-code">SAT-SRB</div>
+	  </div>
 
 	<div class="project project-with-image">
 	  <div class="project-title-text">
