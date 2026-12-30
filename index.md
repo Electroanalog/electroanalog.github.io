@@ -25,6 +25,13 @@ title: Home
 	</div>
 
 	<div class="projects">
+		<div class="project">
+			<a href="/sega-cd-e-bios">Sega CD Enhanced BIOS</a>
+			<div class="description">
+		 	 Hybrid Region-Free BIOS for Sega CD Model 1 and Model 2, featuring customizable startup themes, enhanced configuration menu, disc identification, Autorun, 32X Neptune theme, Mega Mouse support and automatic settings persistence.
+		</div>
+		<div class="project-code">SegaCD E-BIOS</div>
+	  </div>
 	  <div class="project">
 		<a href="/sat-srb">Saturn Smart Reset Button</a>
 		<div class="description">
